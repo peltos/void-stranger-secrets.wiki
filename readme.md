@@ -17,7 +17,7 @@
 ## B001-B028 
 ### Lord ??? Domain - ??? Lord  
   
-<img src="./B001.png" alt="mural 1" width="200"/>  <img src="./mural1.png" alt="mural 1" width="200"/> 
+<img src="B001.png" alt="mural 1" width="200"/>  <img src="mural1.png" alt="mural 1" width="200"/> 
 
   - Brand ??? - 
     - Translation: ONLY MEMORY REMAINS
@@ -31,7 +31,7 @@
 ### Lord Bee's Domain - Smiling Lord  
   - devoted to Lord Add 
 
-<img src="./B029.png" alt="mural 2" width="200"/>  <img src="./mural2.png" alt="mural 2" width="200"/>   
+<img src="B029.png" alt="mural 2" width="200"/>  <img src="mural2.png" alt="mural 2" width="200"/>   
   - Bee's brand 
     - Translation: Mioens
     - Actual Translation: ONLY .I..E...... REMAINS
@@ -44,7 +44,7 @@
 ## B057-B084 
 ### Lord Mon's Domain - Covetous Lord
 
-<img src="./B057.png" alt="mural 3" width="200"/>  <img src="./mural3.png" alt="mural 3" width="200"/>
+<img src="B057.png" alt="mural 3" width="200"/>  <img src="mural3.png" alt="mural 3" width="200"/>
 
   - Mon's Brand
     - Get: wings 
@@ -55,7 +55,7 @@
 ## B085-B112 
 ### Lord Tan's Domain - Shunned Lord
 
-<img src="./B085.png" alt="mural 4" width="200"/>  <img src="./mural4.png" alt="mural 4" width="200"/>
+<img src="B085.png" alt="mural 4" width="200"/>  <img src="mural4.png" alt="mural 4" width="200"/>
 
 - Tan's Brand
 - wall hint + used to be a seal - ends in B111
@@ -66,7 +66,7 @@
 ### Lord ??? Domain - Feeble/Indecisive Lord 
 - Didn't choose a side when the war happend
 
-<img src="./B113.png" alt="mural 5" width="200"/>  <img src="./mural5.png" alt="mural 5" width="200"/>
+<img src="B113.png" alt="mural 5" width="200"/>  <img src="mural5.png" alt="mural 5" width="200"/>
 - ??? brand 
   - Get: sword 
   - Exit goes to B140
@@ -78,7 +78,7 @@
 ## B141-B168 
 ### Lord ???
 
-<img src="./B141-1.png" alt="mural 6" width="200"/> <img src="./B141-2.png" alt="mural 6" width="200"/>  <img src="./mural6.png" alt="mural 2" width="200"/>
+<img src="B141-1.png" alt="mural 6" width="200"/> <img src="B141-2.png" alt="mural 6" width="200"/>  <img src="mural6.png" alt="mural 2" width="200"/>
 
  - ??? brand
    - weird statue
@@ -91,7 +91,7 @@
 ### Lord Lev's Domain - Devious Lord
   - Killed himself after his sister died
 
-<img src="./B169.png" alt="mural 7" width="200"/>  <img src="./mural7.png" alt="mural 7" width="200"/>
+<img src="B169.png" alt="mural 7" width="200"/>  <img src="mural7.png" alt="mural 7" width="200"/>
 
   - Lev's Brand 
     - Forced open chest
@@ -103,7 +103,7 @@
 ## B197-B224 
 ### Lord Cif's Domain
 
-(no mural picture because it's blocked) <img src="./mural8.png" alt="mural 8" width="200"/> 
+(no mural picture because it's blocked) <img src="mural8.png" alt="mural 8" width="200"/> 
 
   - Cif's brand
     - hint for upgraded staff 
